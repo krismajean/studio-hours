@@ -1,0 +1,24 @@
+:root { --ink: #16161a; --muted: #64646e; --line: #dcdce2; --bg: #f7f7f8; --card: #fff; --accent: #2440a8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, sans-serif; }
+main { max-width: 56rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1rem 0 0.25rem; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 0; padding-bottom: 0.5rem; border-bottom: 1px solid var(--line); }
+a { color: var(--accent); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; }
+label { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+input, select, textarea { font: inherit; font-weight: 400; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 0.45rem 0.6rem; min-height: 2.4rem; width: 100%; }
+button, .button { font: inherit; font-size: 0.9rem; font-weight: 600; min-height: 2.4rem; padding: 0 1rem; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+button.primary, .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; }
+.between { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; justify-content: space-between; align-items: center; }
+.grid { display: grid; gap: 0.75rem; margin-top: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+.wide { grid-column: 1 / -1; }
+.muted { color: var(--muted); }
+.error { color: #b42318; font-weight: 600; }
+.box { margin-top: 1rem; padding: 0.75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.check { flex-direction: row; align-items: center; gap: 0.4rem; min-height: 2.4rem; }
+.check input { width: auto; min-height: 0; }
+.pre { white-space: pre-wrap; }

@@ -351,7 +351,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     @MainActor private func snapshot(to path: String) async {
         let model = Model.shared
         await model.sync()
-        model.draft.note = "Snapshot test"
+        model.draft.note = "Homepage layout"
         model.start()
         model.startedEarlier(15)
         model.stop()
